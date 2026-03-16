@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<body>
+ <script>
+    var x=10;
+    var y=8;
+    var z=x+y;
+    console.log("vaule of x="+x);
+    console.log("vaule of y="+y);
+    console.log("vaule of z="+z);
+{
+    let x=4;
+    let y=9;
+    let z=x+y;
+    console.log(z);
+}
+{    const Pi=3.14
+    console.log(Pi);
+}
+    var globalVar = "I am a global value"; 
+    console.log("Global variable:", globalVar); 
+
+    function funtionName(){
+        var localVar ="I am local to this function!";
+        console.log("Inside function:", localVar);
+    }
+    funtionName();
+    function LetFunction(){
+        let x=10;
+        let y=8;
+        console.log("Total "+x+y);
+    }
+    LetFunction()
+
+ </script>   
+</body>
+</html>
